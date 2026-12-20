@@ -1,0 +1,22 @@
+# Showcase only — never publish the paid product or local artifacts
+node_modules/
+dist/
+.angular/
+playwright-report/
+test-results/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tgz
+*.pem
+*.key
+*.p12
+*.pfx
+package-lock.json
+src/
+e2e/
+scripts/
