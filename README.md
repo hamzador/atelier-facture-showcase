@@ -17,7 +17,11 @@
 
 ## Product preview
 
-> Actual product screenshots will be added to the [gallery](products/atelier-facture/screenshots/README.md) after visual review. We do not use mock or AI-generated screenshots as evidence of the UI.
+![Atelier Facture — product home](products/atelier-facture/screenshots/01-home.png)
+
+Explore the [13-screen static demo gallery](products/atelier-facture/screenshots/README.md): dashboard, quote editor and Kanban, invoices, accounting, payments, customization, dark mode, mobile and English interface. Real application captures with fictional data, visually reviewed. The existing home illustration is AI-generated, as disclosed in the gallery; the UI captures themselves are authentic.
+
+The public demonstration is this static gallery, without GitHub Pages or a hosted interactive app.
 
 ### Designed for developers
 

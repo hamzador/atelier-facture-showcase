@@ -17,7 +17,11 @@
 
 ## Captures
 
-Les captures réelles de l'interface seront ajoutées dans la [galerie](products/atelier-facture/screenshots/README.md) après vérification visuelle. Aucune capture fictive ne sera présentée comme une image du logiciel.
+![Atelier Facture — accueil du produit](products/atelier-facture/screenshots/01-home.png)
+
+Découvrez la [démonstration statique en 13 captures](products/atelier-facture/screenshots/README.md) : tableau de bord, éditeur et Kanban des devis, factures, comptabilité, paiements, personnalisation, thème sombre, mobile et interface anglaise. Captures réelles avec données fictives, inspectées visuellement. L'illustration d'accueil existante est générée par IA, comme indiqué dans la galerie ; les captures d'interface sont authentiques.
+
+La démonstration publique est cette galerie statique, sans GitHub Pages ni application interactive hébergée.
 
 ## Pour les développeurs
 

@@ -4,6 +4,14 @@
 
 **Launch price: €9.99**, one-time (checkout taxes and conditions vary by channel). Source package sold separately; **no source files are published here**.
 
+## Static product demo
+
+![Atelier Facture — home](screenshots/01-home.png)
+
+[Explore all 13 real screenshots](screenshots/README.md), organized by feature: dashboard, quotes and Kanban, invoices, accounting, payments and customization, plus [dark mode](screenshots/README.md#dark-mode), [mobile](screenshots/README.md#mobile) and [English](screenshots/README.md#english).
+
+The public demo is a static gallery with fictional data, without GitHub Pages or a hosted interactive application. The existing home illustration is disclosed as AI-generated in the gallery. Capture framing and technical limitations are documented there.
+
 ## Main features
 
 | Area | Included in the developer template |
@@ -34,6 +42,6 @@ Proposed perpetual, non-exclusive commercial license for **one distinct end prod
 
 ## Product availability
 
-We will add **verified** marketplace links and a browser-demo link after publication. No public live preview or checkout is claimed at this stage.
+The public demonstration is the static screenshot gallery linked above. We will add **verified** marketplace purchase links only after publication. No hosted interactive preview or working checkout is claimed.
 
 Questions: [supportdeveloppeur@gmail.com](mailto:supportdeveloppeur@gmail.com).

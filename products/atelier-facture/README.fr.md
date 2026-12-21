@@ -4,6 +4,14 @@
 
 **Prix de lancement : 9,99 €**, en paiement unique (taxes et modalités selon la plateforme). Le code source est vendu séparément et n'est **pas publié sur ce dépôt**.
 
+## Démonstration statique
+
+![Atelier Facture — accueil](screenshots/01-home.png)
+
+[Découvrir les 13 captures réelles](screenshots/README.md), organisées par fonctionnalité : tableau de bord, devis et Kanban, factures, comptabilité, paiements et personnalisation, ainsi que [le thème sombre](screenshots/README.md#dark-mode), [le mobile](screenshots/README.md#mobile) et [l'anglais](screenshots/README.md#english).
+
+La démonstration publique est une galerie statique avec données fictives, sans GitHub Pages ni application interactive hébergée. L'origine IA de l'illustration d'accueil existante et les limites de cadrage sont signalées dans la galerie.
+
 ## Fonctionnalités
 
 | Domaine | Fonctionnalités du template développeur |
@@ -34,6 +42,6 @@ Offre envisagée : licence commerciale perpétuelle pour **un produit final dist
 
 ## Disponibilité
 
-Les liens vers les marketplaces et la démonstration publique seront ajoutés après vérification de leur publication effective. Aucun lien de paiement ou de démo opérationnel n'est actuellement revendiqué.
+La démonstration publique est la galerie statique ci-dessus. Les liens d’achat vers les marketplaces seront ajoutés après vérification de leur publication effective. Aucun paiement opérationnel ni démo interactive hébergée ne sont revendiqués.
 
 Questions : [supportdeveloppeur@gmail.com](mailto:supportdeveloppeur@gmail.com).
