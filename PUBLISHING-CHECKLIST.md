@@ -14,6 +14,6 @@
 - [x] Retain the launch price of €9.99 / 9,99 € and the existing technical and commercial limitations.
 - [x] Verify all relative image links and the 13 PNG dimensions before publishing.
 - [x] Present mobile, English and dark-mode views.
-- [ ] Verify the published commit and all 13 PNGs after pushing to main.
+- [x] Verify the published commit and all 13 PNGs after pushing to main: all 19 Markdown/PNG files retrieved from GitHub matched their committed bytes; repository public, default branch main, GitHub Pages disabled.
 
 This repository is designed to accompany the private source repository, not replace or fork it.
