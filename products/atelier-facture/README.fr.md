@@ -55,7 +55,7 @@ Les droits d’utilisation dépendent de la plateforme et de la licence associé
 
 | Plateforme | Utilisation autorisée |
 | --- | --- |
-| Payhip — offre en préparation, pas encore disponible | Usage personnel et non commercial uniquement. Aucun usage en entreprise, projet client ou service payant. |
+| [Payhip](https://payhip.com/b/ePd46) | Usage personnel et non commercial uniquement. Aucun usage en entreprise, projet client ou service payant. |
 | Gumroad | Usage professionnel et commercial pour un produit final distinct, selon la licence fournie. |
 | Zero to Hundred | Usage personnel ou commercial dans un nombre illimité de projets propres au même acheteur, selon la licence fournie. |
 
