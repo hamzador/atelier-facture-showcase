@@ -55,7 +55,7 @@ Your permitted use depends on the platform and licence associated with your purc
 
 | Platform | Permitted use |
 | --- | --- |
-| Payhip — offer in preparation, not yet available | Personal, non-commercial use only. No company use, client projects or paid services. |
+| [Payhip](https://payhip.com/b/ePd46) | Personal, non-commercial use only. No company use, client projects or paid services. |
 | Gumroad | Professional and commercial use for one distinct end product, subject to the supplied licence. |
 | Zero to Hundred | Personal or commercial use in an unlimited number of the same buyer’s own projects, subject to the supplied licence. |
 
@@ -67,7 +67,7 @@ Documentation is included; no subscription, hosting or personalized setup is inc
 ## Product availability
 
 
-The public demonstration is the static screenshot gallery linked above. Gumroad and Zero to Hundred offer commercial licences; Payhip is in preparation. No hosted interactive demonstration is provided.
+The public demonstration is the static screenshot gallery linked above. [Payhip personal-use offer](https://payhip.com/b/ePd46). For professional use, choose Gumroad or Zero to Hundred under its own licence. No hosted interactive demonstration is provided.
 
 
 Questions: [supportdeveloppeur@gmail.com](mailto:supportdeveloppeur@gmail.com).
