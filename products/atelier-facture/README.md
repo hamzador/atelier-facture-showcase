@@ -1,18 +1,26 @@
 # Atelier Facture — Angular 21 Invoice & Quote Admin Template
 
+
 [Français](README.fr.md) · [Showcase home](../../README.md) · [Screenshots](screenshots/README.md)
+
 
 **Launch price: €9.99**, one-time (checkout taxes and conditions vary by channel). Source package sold separately; **no source files are published here**.
 
+
 ## Static product demo
+
 
 ![Atelier Facture — home](screenshots/01-home.png)
 
+
 [Explore all 13 real screenshots](screenshots/README.md), organized by feature: dashboard, quotes and Kanban, invoices, accounting, payments and customization, plus [dark mode](screenshots/README.md#dark-mode), [mobile](screenshots/README.md#mobile) and [English](screenshots/README.md#english).
+
 
 The public demo is a static gallery with fictional data, without GitHub Pages or a hosted interactive application. The existing home illustration is disclosed as AI-generated in the gallery. Capture framing and technical limitations are documented there.
 
+
 ## Main features
+
 
 | Area | Included in the developer template |
 | --- | --- |
@@ -25,23 +33,42 @@ The public demo is a static gallery with fictional data, without GitHub Pages or
 | Customization | Bilingual interface, light/dark mode, document appearance |
 | Integration example | OpenAPI contract, HTTP adapter, local mock server |
 
+
 ## Technical details
+
 
 - Angular 21, TypeScript, standalone components.
 - Node.js 24 required to work with the provided source package.
 - Buyer package includes documentation, dependency lockfile, fictional demo data and development scripts.
 - Automated release verification reported **221 unit tests and 205 browser E2E tests** across desktop and mobile emulations; results apply to the tested candidate, not an external certification.
 
+
 ## Scope and limitations
+
 
 This is a **developer template**. It is not a hosted application, certified accounting software or a complete production backend. The browser demo uses fictitious data and demonstration-only session/role controls. Real user authentication, tenant isolation, database persistence, email sending, qualified signatures, e-invoicing submission, refunds and legal/accounting compliance require further development or verification. Fiscal indicators are illustrative.
 
-## License and support
 
-Proposed perpetual, non-exclusive commercial license for **one distinct end product** per purchase, including commercial modification and deployment. Redistribution of the original template as a competing template is prohibited, without restricting rights granted independently by third-party open-source licenses. Documentation only; no personalized support or subscription. **Final legal texts are not yet published or effective.**
+## Licence by purchase platform
+
+Your permitted use depends on the platform and licence associated with your purchase:
+
+| Platform | Permitted use |
+| --- | --- |
+| Payhip — offer in preparation, not yet available | Personal, non-commercial use only. No company use, client projects or paid services. |
+| Gumroad | Professional and commercial use for one distinct end product, subject to the supplied licence. |
+| Zero to Hundred | Personal or commercial use in an unlimited number of the same buyer’s own projects, subject to the supplied licence. |
+
+For company or client use, choose a suitable commercial offer; a Payhip purchase does not grant commercial rights. Standalone resale or redistribution of the template itself is prohibited, including modified versions, without limiting independent third-party licence rights. This showcase repository grants no licence to the private source code and does not change rights under an existing purchase.
+
+Documentation is included; no subscription, hosting or personalized setup is included. Mandatory consumer rights remain unaffected. Check the selected platform’s licence, currency, total price and applicable taxes before purchase.
+
 
 ## Product availability
 
-The public demonstration is the static screenshot gallery linked above. We will add **verified** marketplace purchase links only after publication. No hosted interactive preview or working checkout is claimed.
+
+The public demonstration is the static screenshot gallery linked above. Gumroad and Zero to Hundred offer commercial licences; Payhip is in preparation. No hosted interactive demonstration is provided.
+
 
 Questions: [supportdeveloppeur@gmail.com](mailto:supportdeveloppeur@gmail.com).
+
